@@ -1,0 +1,4 @@
+.csv/
+mnist/
+.vscode/
+__pycache__/
